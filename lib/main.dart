@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-// import 'package:flutter_routing/routes/home.dart';
-import 'package:flutter_routing/routes.dart';
+// import 'routes/home.dart';
+import 'routes.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,18 +12,22 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Navigation and Routes',
-      // On the fly
+      // --- Différentes manières de gérer la navigation ---
+
+      // 1 - Méthode directe (On the fly) : définir une page d’accueil fixe.
       // home: const HomeScreen(),
 
-      // Named Routes
+      // 2 - Méthode via les routes nommées (Named Routes) (déclarées dans un map).
       // routes: AppRoutes.appRoutes,
 
-      // onGenerateRoute
-      initialRoute: AppRoutes.homeRoute,
-      onGenerateRoute: AppRoutes.generateRoute,
+      // 3 - Méthode dynamique (onGenerateRoute) : utiliser onGenerateRoute pour gérer la navigation de manière centralisée.
+      initialRoute: AppRoutes
+          .homeRoute, // Définit la première page affichée au lancement.
+      onGenerateRoute: AppRoutes
+          .generateRoute, // Gère la navigation vers les différentes pages selon leur nom.
     );
   }
 }

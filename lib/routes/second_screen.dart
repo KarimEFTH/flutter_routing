@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-// import 'package:flutter_routing/routes/detail_screen.dart';
-import 'package:flutter_routing/routes.dart';
+// import 'detail_screen.dart';
+import '../routes.dart';
 
 class SecondScreen extends StatelessWidget {
   const SecondScreen({super.key});
@@ -33,7 +33,7 @@ class SecondScreen extends StatelessWidget {
               //   ),
               // );
 
-              // Named Routes & onGenerateRoute
+              // Named Routes & (onGenerateRoute)
               Navigator.pushNamed(context, AppRoutes.detailRoute);
             },
             child: const Text("Go to Detail Screen"),

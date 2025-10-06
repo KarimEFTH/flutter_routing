@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import 'package:flutter_routing/routes/detail_screen.dart';
-import 'package:flutter_routing/routes/home.dart';
-import 'package:flutter_routing/routes/second_screen.dart';
+import 'routes/detail_screen.dart';
+import 'routes/home.dart';
+import 'routes/second_screen.dart';
 
 class AppRoutes {
   static const String homeRoute = "/";
@@ -16,7 +16,7 @@ class AppRoutes {
   //   AppRoutes.detailRoute: (context) => DetailScreen(),
   // };
 
-  // onGenerateRoute
+  // (onGenerateRoute)
   static Route<dynamic> generateRoute(RouteSettings settings) {
     switch (settings.name) {
       case AppRoutes.homeRoute:

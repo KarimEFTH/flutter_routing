@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-// import 'package:flutter_routing/routes/second_screen.dart';
-import 'package:flutter_routing/routes.dart';
+// import 'second_screen.dart';
+import '../routes.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -27,7 +27,7 @@ class HomeScreen extends StatelessWidget {
                 //   ),
                 // );
 
-                // Named Routes & onGenerateRoute
+                // Named Routes & (onGenerateRoute)
                 Navigator.pushNamed(context, AppRoutes.secondRoute);
               },
               child: const Text("Go to Second Screen"),
